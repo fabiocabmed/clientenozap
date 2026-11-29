@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Gleice Kelly | Nail Designer • Castanheira / Marambaia — Belém</title>
+  <meta name="description" content="Alongamentos de Gel na Fibra de Vidro com acabamento natural e alta durabilidade na região da Castanheira e Marambaia, em Belém. Agende seu horário pelo WhatsApp." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-cream: #FAF3ED;
+      --bg-blush: #F3E5DA;
+      --card-white: #FFFFFF;
+      --border-nude: #EAD8CC;
+      --terracotta: #B88678;
+      --terracotta-dark: #9E6B5D;
+      --terracotta-soft: #F6EAE3;
+      --coffee-ink: #2C221E;
+      --coffee-muted: #66554E;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--coffee-ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.015em;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Cabeçalho */
+    .header {
+      background: rgba(250, 243, 237, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-nude);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-decoration: none;
+      color: var(--coffee-ink);
+    }
+
+    .brand-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--card-white);
+      border: 2px solid var(--terracotta);
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(184, 134, 120, 0.24);
+    }
+
+    .brand-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      display: block;
+    }
+
+    .brand-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-size: 21px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.05;
+    }
+
+    .brand-sub {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--terracotta-dark);
+      margin-top: 3px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 26px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    @media (min-width: 820px) {
+      .nav-links { display: flex; }
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--coffee-muted);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--terracotta-dark);
+    }
+
+    /* Botões CTA */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 14px 24px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.22s ease;
+    }
+
+    .btn-terracotta {
+      background: var(--terracotta);
+      color: var(--white);
+      box-shadow: 0 12px 26px rgba(184, 134, 120, 0.34);
+    }
+
+    .btn-terracotta:hover {
+      background: var(--terracotta-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 30px rgba(158, 107, 93, 0.38);
+    }
+
+    .btn-outline {
+      background: var(--card-white);
+      color: var(--coffee-ink);
+      border: 1.5px solid var(--border-nude);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--terracotta);
+      color: var(--terracotta-dark);
+    }
+
+    .btn-sm {
+      padding: 10px 18px;
+      font-size: 13px;
+      border-radius: 12px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 74px;
+      background: radial-gradient(circle at top right, #F2E2D6 0%, #FAF3ED 62%);
+      border-bottom: 1px solid var(--border-nude);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: var(--terracotta-soft);
+      border: 1px solid var(--border-nude);
+      color: var(--terracotta-dark);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.45rem, 4.8vw, 3.65rem);
+      line-height: 1.06;
+      font-weight: 700;
+      color: var(--coffee-ink);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--terracotta-dark);
+      font-style: italic;
+    }
+
+    .hero-lead {
+      font-size: 16.5px;
+      color: var(--coffee-muted);
+      max-width: 560px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hero-pill {
+      background: var(--card-white);
+      border: 1px solid var(--border-nude);
+      padding: 7px 13px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--coffee-muted);
+    }
+
+    /* Card Editorial GK + Retrato Oficial no Hero */
+    .hero-card {
+      background: var(--card-white);
+      border: 1.5px solid var(--border-nude);
+      border-radius: 28px;
+      padding: 18px;
+      box-shadow: 0 24px 48px rgba(44, 34, 30, 0.09);
+      position: relative;
+    }
+
+    .gk-banner-box {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #FBF4EE 0%, #EFE0D4 100%);
+      border: 1px solid var(--border-nude);
+      padding: 24px 20px 66px;
+      text-align: center;
+    }
+
+    .gk-watermark {
+      width: 100%;
+      max-width: 260px;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .profile-medallion {
+      width: 156px;
+      height: 156px;
+      border-radius: 50%;
+      margin: -78px auto 14px;
+      border: 5px solid var(--card-white);
+      background: linear-gradient(135deg, #A4532B 0%, #803B1B 100%);
+      box-shadow: 0 16px 34px rgba(44, 34, 30, 0.22);
+      overflow: hidden;
+      position: relative;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 40px;
+      font-weight: 700;
+    }
+
+    .profile-medallion img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 14%;
+      display: block;
+    }
+
+    .hero-card-caption {
+      text-align: center;
+      padding: 4px 10px 8px;
+    }
+
+    .hero-card-caption strong {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: block;
+      color: var(--coffee-ink);
+      line-height: 1.1;
+    }
+
+    .hero-card-caption span {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--terracotta-dark);
+      font-weight: 700;
+      display: block;
+      margin-top: 4px;
+    }
+
+    /* Seções */
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-blush);
+      border-top: 1px solid var(--border-nude);
+      border-bottom: 1px solid var(--border-nude);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 46px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.1rem, 4vw, 2.95rem);
+      line-height: 1.1;
+      font-weight: 700;
+      color: var(--coffee-ink);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      font-size: 15.5px;
+      color: var(--coffee-muted);
+    }
+
+    /* Especialidades (4 Cards Limpos) */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 680px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .service-card {
+      background: var(--card-white);
+      border: 1.5px solid var(--border-nude);
+      border-radius: 22px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.25s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--terracotta);
+      box-shadow: 0 18px 36px rgba(44, 34, 30, 0.08);
+    }
+
+    .service-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .service-num {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--terracotta-dark);
+      background: var(--terracotta-soft);
+      padding: 4px 11px;
+      border-radius: 8px;
+    }
+
+    .service-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--coffee-muted);
+    }
+
+    .service-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 10px;
+      color: var(--coffee-ink);
+    }
+
+    .service-card p {
+      font-size: 14.5px;
+      color: var(--coffee-muted);
+      margin-bottom: 18px;
+    }
+
+    .service-link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--terracotta-dark);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--bg-cream);
+    }
+
+    /* Galeria de Resultados Reais */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    @media (min-width: 840px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .gallery-item-wide {
+        grid-column: span 2;
+      }
+    }
+
+    .gallery-card {
+      background: var(--card-white);
+      border: 1.5px solid var(--border-nude);
+      border-radius: 22px;
+      padding: 10px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(44, 34, 30, 0.05);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-photo {
+      width: 100%;
+      height: 260px;
+      border-radius: 15px;
+      overflow: hidden;
+      position: relative;
+      background: #F4E8DF;
+    }
+
+    @media (min-width: 840px) {
+      .gallery-photo {
+        height: 310px;
+      }
+    }
+
+    .gallery-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .gallery-card:hover .gallery-photo img {
+      transform: scale(1.04);
+    }
+
+    .gallery-caption {
+      padding: 12px 8px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .gallery-caption strong {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--coffee-ink);
+    }
+
+    .gallery-caption span {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--terracotta-dark);
+      background: var(--terracotta-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Depoimentos Reais (4 Cards) */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 640px) {
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 980px) {
+      .reviews-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .review-card {
+      background: var(--card-white);
+      border: 1.5px solid var(--border-nude);
+      border-radius: 22px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 24px rgba(44, 34, 30, 0.04);
+    }
+
+    .stars {
+      color: var(--terracotta);
+      font-size: 15px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .review-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--coffee-ink);
+      margin-bottom: 16px;
+    }
+
+    .review-author strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--coffee-ink);
+    }
+
+    .review-author span {
+      font-size: 12px;
+      color: var(--terracotta-dark);
+      font-weight: 600;
+    }
+
+    /* Localização & Atendimento */
+    .location-box {
+      background: var(--card-white);
+      border: 1.5px solid var(--border-nude);
+      border-radius: 28px;
+      padding: 36px 28px;
+      box-shadow: 0 22px 48px rgba(44, 34, 30, 0.07);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 860px) {
+      .location-box {
+        padding: 46px 48px;
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .location-box h2 {
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      line-height: 1.1;
+      margin: 12px 0 14px;
+    }
+
+    .location-box p {
+      font-size: 15.5px;
+      color: var(--coffee-muted);
+      margin-bottom: 18px;
+    }
+
+    .privacy-notice {
+      background: var(--terracotta-soft);
+      border-left: 4px solid var(--terracotta);
+      border-radius: 12px;
+      padding: 15px 18px;
+      font-size: 13.5px;
+      color: var(--coffee-ink);
+      margin-bottom: 24px;
+    }
+
+    .location-side-card {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-nude);
+      border-radius: 22px;
+      padding: 26px;
+      text-align: center;
+    }
+
+    .location-side-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      margin-bottom: 8px;
+    }
+
+    .location-side-card p {
+      font-size: 13.5px;
+      margin-bottom: 20px;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--coffee-ink);
+      color: #D8C8BE;
+      padding: 26px 0;
+      font-size: 12.5px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer strong {
+      color: var(--white);
+    }
+
+    .btn-share {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .btn-share:hover {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+    }
+
+    .toast-copy {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--coffee-ink);
+      color: var(--white);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 60;
+    }
+
+    .toast-copy.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <div class="brand-avatar">
+          <img
+            src="/gleice-perfil.jpg"
+            alt="Gleice Kelly"
+            onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-family:Cormorant Garamond,serif;font-weight:700;font-size:19px;color:#9E6B5D;\'>GK</span>';"
+          />
+        </div>
+        <div>
+          <div class="brand-title">Studio Gleice Kelly</div>
+          <div class="brand-sub">Nail Designer • Belém — PA</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#galeria">Resultados Reais</a>
+        <a href="#depoimentos">Clientes</a>
+        <a href="#localizacao">Atendimento</a>
+      </nav>
+
+      <a
+        href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20os%20hor%C3%A1rios%20dispon%C3%ADveis%20para%20alongamento."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-terracotta btn-sm"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+        Agendar
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO PRINCIPAL -->
+  <section id="topo" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Atendimento Exclusivo com Hora Marcada • Castanheira / Marambaia</div>
+        <h1>
+          Alongamentos de Gel na Fibra de Vidro com <span>Acabamento Natural</span> e Alta Durabilidade
+        </h1>
+        <p class="hero-lead">
+          Para mulheres que buscam praticidade &amp; elegância na região da <strong>Castanheira e Marambaia</strong>, em Belém. Estrutura leve, curvatura delicada e atendimento individualizado sem pressa.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20os%20hor%C3%A1rios%20dispon%C3%ADveis%20para%20alongamento."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-terracotta"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+            Consultar Horários no WhatsApp
+          </a>
+          <a href="#galeria" class="btn btn-outline">
+            Ver Resultados Reais ↓
+          </a>
+        </div>
+
+        <div class="hero-pills">
+          <span class="hero-pill">✦ Curvatura Natural &amp; Fina</span>
+          <span class="hero-pill">✦ Estúdio Climatizado</span>
+          <span class="hero-pill">✦ Atendimento Individualizado</span>
+        </div>
+      </div>
+
+      <!-- Card Identidade GK + Foto Oficial da Gleice Kelly -->
+      <div class="hero-card">
+        <div class="gk-banner-box">
+          <svg class="gk-watermark" viewBox="0 0 360 175" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Monograma GK">
+            <path d="M174 38C162 26 146 19 128 19C92 19 64 48 64 86C64 124 92 153 128 153C158 153 183 133 191 105H134" stroke="#C59688" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M188 24V159M188 92L258 24M212 69L268 159" stroke="#9E6B5D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+          </svg>
+        </div>
+
+        <div class="profile-medallion">
+          <img
+            src="/gleice-perfil.jpg"
+            alt="Gleice Kelly — Nail Designer"
+            onerror="this.style.display='none'; this.parentElement.innerHTML='GK';"
+          />
+        </div>
+
+        <div class="hero-card-caption">
+          <strong>Gleice Kelly</strong>
+          <span>Para mulheres que buscam praticidade &amp; elegância</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 1 — ESPECIALIDADES DO ESTÚDIO -->
+  <section id="especialidades" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Especialidades do Estúdio</div>
+        <h2>Cuidado técnico e delicadeza em cada detalhe</h2>
+        <p>
+          Procedimentos personalizados para o formato das suas mãos, priorizando a saúde da lâmina natural e um acabamento impecável.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <a
+          href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20os%20hor%C3%A1rios%20dispon%C3%ADveis%20para%20alongamento%20em%20gel%20na%20fibra%20de%20vidro."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="service-card"
+        >
+          <div>
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-tag">Mais Procurado</span>
+            </div>
+            <h3>Alongamento em Gel na Fibra de Vidro</h3>
+            <p>
+              Estrutura fina, resistente e curvatura natural pensada para o seu dia a dia.
+            </p>
+          </div>
+          <div class="service-link">
+            <span>Consultar horários no WhatsApp</span>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <a
+          href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20os%20hor%C3%A1rios%20dispon%C3%ADveis%20para%20banho%20em%20gel%20ou%20manuten%C3%A7%C3%A3o."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="service-card"
+        >
+          <div>
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-tag">Durabilidade &amp; Brilho</span>
+            </div>
+            <h3>Banho em Gel e Manutenção</h3>
+            <p>
+              Proteção, brilho intenso e alinhamento perfeito para manter suas unhas impecáveis por semanas.
+            </p>
+          </div>
+          <div class="service-link">
+            <span>Consultar horários no WhatsApp</span>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <a
+          href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20sobre%20recupera%C3%A7%C3%A3o%20de%20unhas%20ro%C3%ADdas."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="service-card"
+        >
+          <div>
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-tag">Transformação</span>
+            </div>
+            <h3>Recuperação de Unhas Roídas</h3>
+            <p>
+              Técnica especializada para devolver formato, resistência e autoestima já na primeira sessão.
+            </p>
+          </div>
+          <div class="service-link">
+            <span>Agendar avaliação no WhatsApp</span>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <a
+          href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20sobre%20as%20pr%C3%B3ximas%20turmas%20dos%20Cursos%20Profissionais."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="service-card"
+        >
+          <div>
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-tag">Formação</span>
+            </div>
+            <h3>Cursos Profissionais</h3>
+            <p>
+              Formação prática para quem deseja iniciar ou se aperfeiçoar na área <em>(consulte próximas turmas pelo WhatsApp)</em>.
+            </p>
+          </div>
+          <div class="service-link">
+            <span>Consultar próximas turmas</span>
+            <span>↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 2 — GALERIA DE RESULTADOS REAIS -->
+  <section id="galeria" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Portfólio Studio GK</div>
+        <h2>Resultados reais feitos no estúdio</h2>
+        <p>
+          Acabamento fino, simetria e brilho duradouro em cada atendimento realizado com hora marcada.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Foto 1: Alongamento amendoado nude translúcido -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gleice-unha-nude.jpg"
+              alt="Alongamento amendoado nude translúcido com acabamento natural"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Amendoado Nude Translúcido</strong>
+            <span>Fibra de Vidro</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 2: Alongamento natural com brilho -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gleice-unha-brilho.jpg"
+              alt="Alongamento natural com brilho delicado"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Natural com Brilho Delicado</strong>
+            <span>Acabamento Fino</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 3: Amendoado vermelho clássico -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gleice-unha-vermelha.jpg"
+              alt="Alongamento amendoado vermelho clássico"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Amendoado Vermelho Clássico</strong>
+            <span>Alta Durabilidade</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 4: Efeito olho de gato verde-oliva/bronze -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gleice-unha-olho-gato.jpg"
+              alt="Alongamento efeito olho de gato verde-oliva e bronze"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Efeito Olho de Gato Oliva &amp; Bronze</strong>
+            <span>Exclusivo</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 5: Ambiente climatizado do estúdio -->
+        <figure class="gallery-card gallery-item-wide">
+          <div class="gallery-photo">
+            <img
+              src="/gleice-estudio.jpg"
+              alt="Ambiente climatizado e acolhedor do Studio Gleice Kelly"
+              style="object-position: center 55%;"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Estúdio Climatizado • Atendimento Individualizado</strong>
+            <span>Castanheira / Marambaia</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div style="text-align: center; margin-top: 38px;">
+        <a
+          href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20os%20hor%C3%A1rios%20dispon%C3%ADveis%20para%20alongamento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-terracotta"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+          Quero Agendar Meu Horário
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3 — O QUE DIZEM NOSSAS CLIENTES -->
+  <section id="depoimentos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Prova Social</div>
+        <h2>O Que Dizem Nossas Clientes</h2>
+        <p>
+          Avaliações reais de clientes que transformaram suas unhas no Studio Gleice Kelly.
+        </p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p class="review-quote">“Trabalho incrível!”</p>
+          </div>
+          <div class="review-author">
+            <strong>Amanda Larissa</strong>
+            <span>@amandalarissafigueiredo</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p class="review-quote">“Apaixonada 😍😍”</p>
+          </div>
+          <div class="review-author">
+            <strong>Chayanne Fernandes</strong>
+            <span>@chayanne_fernandes</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p class="review-quote">“Que lindo trabalho 😍😍😍”</p>
+          </div>
+          <div class="review-author">
+            <strong>Ellmara Guimarães</strong>
+            <span>@ellmara.guimaraes.1</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p class="review-quote">“Belíssimas 😍❤️”</p>
+          </div>
+          <div class="review-author">
+            <strong>Vick</strong>
+            <span>@vick.storymakerr</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 4 — COMO FUNCIONA O ATENDIMENTO & LOCALIZAÇÃO -->
+  <section id="localizacao" class="section section-alt">
+    <div class="container">
+      <div class="location-box">
+        <div>
+          <div class="eyebrow">Atendimento Individualizado • Sem Espera</div>
+          <h2>Estúdio climatizado na região da Castanheira &amp; Marambaia</h2>
+          <p>
+            Atendimento individualizado, sem espera, em estúdio climatizado na <strong>região da Castanheira (próximo à estação do BRT da Marambaia, Belém - PA)</strong>.
+          </p>
+
+          <div class="privacy-notice">
+            <strong>Privacidade &amp; Organização:</strong> Para sua segurança e organização da agenda, a localização exata é enviada diretamente no WhatsApp após a confirmação do seu horário.
+          </div>
+
+          <a
+            href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20os%20hor%C3%A1rios%20dispon%C3%ADveis%20para%20alongamento."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-terracotta"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+            Chamar no WhatsApp Agora
+          </a>
+        </div>
+
+        <div class="location-side-card">
+          <div class="eyebrow" style="margin-bottom: 12px;">Hora Marcada</div>
+          <h3>Reserve seu horário</h3>
+          <p>
+            Clique abaixo para iniciar uma conversa direta no WhatsApp e consultar os dias e horários disponíveis na semana.
+          </p>
+          <a
+            href="https://wa.me/559181984579?text=Oi%2C%20Gleice!%20Vi%20sua%20p%C3%A1gina%20e%20gostaria%20de%20saber%20os%20hor%C3%A1rios%20dispon%C3%ADveis%20para%20alongamento."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-terracotta"
+            style="width: 100%;"
+          >
+            Consultar Disponibilidade ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ DISCRETO -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        Página ativa via <strong>ClienteNoZap</strong> • Studio Gleice Kelly
+      </div>
+      <button type="button" onclick="compartilharPagina()" class="btn-share">
+        Compartilhar Página ↗
+      </button>
+    </div>
+  </footer>
+
+  <div id="toast-copy" class="toast-copy">✓ Link da página copiado!</div>
+
+  <script>
+    function compartilharPagina() {
+      const url = window.location.href;
+      if (navigator.share) {
+        navigator.share({
+          title: 'Studio Gleice Kelly | Nail Designer',
+          text: 'Alongamentos de Gel na Fibra de Vidro na região da Castanheira e Marambaia — Belém.',
+          url: url
+        }).catch(() => {});
+        return;
+      }
+
+      const inputTemp = document.createElement('input');
+      inputTemp.value = url;
+      document.body.appendChild(inputTemp);
+      inputTemp.select();
+      document.execCommand('copy');
+      document.body.removeChild(inputTemp);
+
+      const toast = document.getElementById('toast-copy');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+  </script>
+</body>
+</html>
