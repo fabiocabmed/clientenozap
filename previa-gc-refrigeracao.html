@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GC Refrigeração | Instalação, Manutenção &amp; Higienização em Belém — PA</title>
+  <meta name="description" content="GC Refrigeração — Seu conforto em boas mãos. Instalação, manutenção preventiva e corretiva, higienização e carga de gás para ar-condicionado Split, Cassete e Piso-Teto em Belém e Região Metropolitana." />
+
+  <!-- Google Fonts: Exo 2 & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy-deep: #071124;
+      --navy-surface: #0D1B38;
+      --navy-card: #112244;
+      --blue-electric: #0084FF;
+      --blue-bright: #38BDF8;
+      --blue-dark: #0062CC;
+      --silver-light: #F1F5F9;
+      --silver-mid: #CBD5E1;
+      --bg-ice: #F4F8FC;
+      --bg-ice-alt: #E9F1FA;
+      --ink-dark: #0B1528;
+      --ink-muted: #475569;
+      --border-ice: #D4E2F1;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-ice);
+      color: var(--ink-dark);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, .font-tech {
+      font-family: 'Exo 2', 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Cabeçalho */
+    .header {
+      background: rgba(7, 17, 36, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    .brand-logo-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #0E2247 0%, #071124 100%);
+      border: 1.5px solid rgba(56, 189, 248, 0.5);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 0 20px rgba(0, 132, 255, 0.35);
+    }
+
+    .brand-title {
+      font-family: 'Exo 2', sans-serif;
+      font-weight: 900;
+      font-size: 19px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      line-height: 1.05;
+      background: linear-gradient(180deg, #FFFFFF 0%, #CBD5E1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-sub {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--blue-bright);
+      margin-top: 3px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 26px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    @media (min-width: 820px) {
+      .nav-links { display: flex; }
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--silver-mid);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue-bright);
+    }
+
+    /* Botões CTA */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 14px 24px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.22s ease;
+    }
+
+    .btn-blue {
+      background: linear-gradient(135deg, var(--blue-electric) 0%, var(--blue-dark) 100%);
+      color: var(--white);
+      box-shadow: 0 12px 26px rgba(0, 132, 255, 0.36);
+    }
+
+    .btn-blue:hover {
+      background: linear-gradient(135deg, #1E94FF 0%, var(--blue-electric) 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(0, 132, 255, 0.48);
+    }
+
+    .btn-outline-dark {
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--white);
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+    }
+
+    .btn-outline-dark:hover {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: var(--blue-bright);
+    }
+
+    .btn-sm {
+      padding: 10px 18px;
+      font-size: 13px;
+      border-radius: 12px;
+    }
+
+    /* Hero Azul Profundo + Prata Metálico */
+    .hero {
+      padding: 58px 0 74px;
+      background: radial-gradient(circle at 82% 20%, #0F2C63 0%, #071124 62%);
+      color: var(--white);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.14fr 0.86fr;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: rgba(0, 132, 255, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      color: #7DD3FC;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-light {
+      background: #E0F2FE;
+      border-color: #BAE6FD;
+      color: #0369A1;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.25rem, 4.5vw, 3.45rem);
+      line-height: 1.08;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, #38BDF8 0%, #E2E8F0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-lead {
+      font-size: 16.5px;
+      color: #CBD5E1;
+      max-width: 565px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 7px 13px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #E2E8F0;
+    }
+
+    /* Card Oficial GC Refrigeração no Hero */
+    .hero-brand-card {
+      background: linear-gradient(160deg, #0D1E3F 0%, #060E1F 100%);
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      border-radius: 28px;
+      padding: 26px 22px;
+      box-shadow: 0 28px 56px rgba(0, 0, 0, 0.55), 0 0 36px rgba(0, 132, 255, 0.22);
+      text-align: center;
+      position: relative;
+    }
+
+    .gc-emblem-wrap {
+      padding: 18px 12px 14px;
+      border-radius: 20px;
+      background: radial-gradient(circle at center, rgba(0, 132, 255, 0.22) 0%, rgba(7, 17, 36, 0.85) 75%);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+    }
+
+    .gc-slogan {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #E2E8F0;
+      margin-top: 8px;
+    }
+
+    .brands-strip {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .brands-strip small {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #7DD3FC;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .brands-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    .brand-chip {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #F8FAFC;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 7px;
+    }
+
+    /* Seções */
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-ice-alt);
+      border-top: 1px solid var(--border-ice);
+      border-bottom: 1px solid var(--border-ice);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 670px;
+      margin: 0 auto 46px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2rem, 3.8vw, 2.8rem);
+      line-height: 1.12;
+      font-weight: 800;
+      color: var(--ink-dark);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      font-size: 15.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Especialidades (4 Cards) */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 680px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1.5px solid var(--border-ice);
+      border-radius: 22px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.25s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--blue-electric);
+      box-shadow: 0 18px 36px rgba(7, 17, 36, 0.09);
+    }
+
+    .service-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .service-num {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--blue-dark);
+      background: #E0F2FE;
+      padding: 4px 11px;
+      border-radius: 8px;
+    }
+
+    .service-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .service-card h3 {
+      font-family: 'Exo 2', sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.22;
+      margin-bottom: 10px;
+      color: var(--ink-dark);
+    }
+
+    .service-card p {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .service-link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue-dark);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--bg-ice);
+    }
+
+    /* Galeria de Serviços Reais */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    @media (min-width: 840px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+    }
+
+    .gallery-card {
+      background: var(--white);
+      border: 1.5px solid var(--border-ice);
+      border-radius: 22px;
+      padding: 10px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(7, 17, 36, 0.06);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-photo {
+      width: 100%;
+      height: 245px;
+      border-radius: 15px;
+      overflow: hidden;
+      position: relative;
+      background: #DCE8F5;
+    }
+
+    @media (min-width: 840px) {
+      .gallery-photo {
+        height: 285px;
+      }
+    }
+
+    .gallery-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .gallery-card:hover .gallery-photo img {
+      transform: scale(1.04);
+    }
+
+    .gallery-caption {
+      padding: 12px 8px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .gallery-caption strong {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .gallery-caption span {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--blue-dark);
+      background: #E0F2FE;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Avaliações Google Maps (2 Cards Reais em Destaque) */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 720px) {
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .review-card {
+      background: var(--white);
+      border: 1.5px solid var(--border-ice);
+      border-radius: 22px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 12px 28px rgba(7, 17, 36, 0.05);
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .stars {
+      color: #F59E0B;
+      font-size: 16px;
+      letter-spacing: 2px;
+    }
+
+    .google-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      background: var(--bg-ice);
+      border: 1px solid var(--border-ice);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .review-quote {
+      font-size: 15.5px;
+      font-weight: 600;
+      line-height: 1.55;
+      color: var(--ink-dark);
+      margin-bottom: 14px;
+    }
+
+    .review-tags {
+      font-size: 12px;
+      color: var(--blue-dark);
+      background: #F0F8FF;
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    .review-author strong {
+      display: block;
+      font-size: 14px;
+      color: var(--ink-dark);
+    }
+
+    .review-author span {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* Bloco Final de Atendimento & Contato */
+    .cta-box {
+      background: linear-gradient(135deg, #071124 0%, #0E234B 100%);
+      color: var(--white);
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+      border-radius: 28px;
+      padding: 38px 28px;
+      box-shadow: 0 24px 52px rgba(7, 17, 36, 0.24);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 860px) {
+      .cta-box {
+        padding: 48px 50px;
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .cta-box h2 {
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      line-height: 1.1;
+      margin: 12px 0 14px;
+    }
+
+    .cta-box p {
+      font-size: 15.5px;
+      color: #CBD5E1;
+      margin-bottom: 22px;
+    }
+
+    .cta-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .cta-chip {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #E2E8F0;
+    }
+
+    .cta-side-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 22px;
+      padding: 28px;
+      text-align: center;
+    }
+
+    .cta-side-card h3 {
+      font-family: 'Exo 2', sans-serif;
+      font-size: 22px;
+      margin-bottom: 8px;
+      color: var(--white);
+    }
+
+    .cta-side-card p {
+      font-size: 13.5px;
+      color: #CBD5E1;
+      margin-bottom: 20px;
+    }
+
+    /* Footer */
+    .footer {
+      background: #040A17;
+      color: #94A3B8;
+      padding: 26px 0;
+      font-size: 12.5px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer strong {
+      color: var(--white);
+    }
+
+    .btn-share {
+      background: rgba(255, 255, 255, 0.09);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .btn-share:hover {
+      background: var(--blue-electric);
+      border-color: var(--blue-electric);
+    }
+
+    .toast-copy {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--navy-deep);
+      color: var(--white);
+      border: 1px solid var(--blue-bright);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 60;
+    }
+
+    .toast-copy.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <div class="brand-logo-box" aria-label="Logomarca GC Refrigeração">
+          <!-- Monograma Vetorial GC (Prata Metálico + Azul Elétrico + Floco de Neve) -->
+          <svg width="36" height="28" viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="silverG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="50%" stop-color="#CBD5E1"/>
+                <stop offset="100%" stop-color="#94A3B8"/>
+              </linearGradient>
+              <linearGradient id="blueC" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#38BDF8"/>
+                <stop offset="100%" stop-color="#0066FF"/>
+              </linearGradient>
+            </defs>
+            <!-- Letra G Prata -->
+            <path d="M54 24H28C21 24 16 29 16 36V54C16 61 21 66 28 66H54V43H37V52H44V57H28C26.5 57 25.5 56 25.5 54V36C25.5 34 26.5 33 28 33H54V24Z" fill="url(#silverG)"/>
+            <!-- Letra C Azul -->
+            <path d="M104 24H74C67 24 62 29 62 36V54C62 61 67 66 74 66H104V56H75C73.5 56 72.5 55 72.5 53V37C72.5 35 73.5 34 75 34H104V24Z" fill="url(#blueC)"/>
+            <!-- Floco de Neve no C -->
+            <path d="M90 38V52M83 45H97M85 40L95 50M95 40L85 50" stroke="#7DD3FC" stroke-width="2.4" stroke-linecap="round"/>
+            <!-- Onda inferior -->
+            <path d="M18 74C45 68 75 68 102 76C75 73 45 73 18 78V74Z" fill="#0084FF"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">GC Refrigeração</div>
+          <div class="brand-sub">Seu Conforto em Boas Mãos</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação">
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Serviços Reais</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#atendimento">Orçamento</a>
+      </nav>
+
+      <a
+        href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Vi%20a%20p%C3%A1gina%20de%20voc%C3%AAs%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20ar-condicionado."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-blue btn-sm"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+        Orçamento
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO PRINCIPAL -->
+  <section id="topo" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Climatização Residencial &amp; Comercial • Belém — PA</div>
+        <h1>
+          Instalação, Manutenção e Higienização de <span>Ar-Condicionado</span> com Padrão Técnico
+        </h1>
+        <p class="hero-lead">
+          Na <strong>GC Refrigeração</strong> seu conforto está em boas mãos. Atendimento técnico pontual e limpo para <strong>Split Hi-Wall, Cassete, Piso-Teto e Inverter</strong> em Belém e Região Metropolitana.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Vi%20a%20p%C3%A1gina%20de%20voc%C3%AAs%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20ar-condicionado."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-blue"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+            Pedir Orçamento no WhatsApp
+          </a>
+          <a href="#galeria" class="btn btn-outline-dark">
+            Ver Serviços Realizados ↓
+          </a>
+        </div>
+
+        <div class="hero-pills">
+          <span class="hero-pill">❄ Split, Cassete &amp; Piso-Teto</span>
+          <span class="hero-pill">❄ Higienização Completa</span>
+          <span class="hero-pill">❄ Atendimento Pontual</span>
+        </div>
+      </div>
+
+      <!-- Card Oficial da Marca GC Refrigeração (Extraído da identidade oficial) -->
+      <div class="hero-brand-card">
+        <div class="gc-emblem-wrap">
+          <svg width="100%" style="max-width: 310px; height: auto; margin: 0 auto; display: block;" viewBox="0 0 360 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logomarca GC Refrigeração">
+            <defs>
+              <linearGradient id="metalSilver" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="45%" stop-color="#E2E8F0"/>
+                <stop offset="55%" stop-color="#94A3B8"/>
+                <stop offset="100%" stop-color="#F8FAFC"/>
+              </linearGradient>
+              <linearGradient id="electricBlue" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#38BDF8"/>
+                <stop offset="50%" stop-color="#0084FF"/>
+                <stop offset="100%" stop-color="#0047B3"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Monograma G Prata Metálico -->
+            <path d="M164 26H104C86 26 74 38 74 56V96C74 114 86 126 104 126H164V74H124V94H141V106H105C99 106 96 102 96 96V56C96 50 99 46 105 46H164V26Z" fill="url(#metalSilver)"/>
+
+            <!-- Monograma C Azul Elétrico -->
+            <path d="M286 26H214C196 26 184 38 184 56V96C184 114 196 126 214 126H286V104H216C210 104 207 100 207 94V58C207 52 210 48 216 48H286V26Z" fill="url(#electricBlue)"/>
+
+            <!-- Floco de Neve dentro do C -->
+            <g stroke="#38BDF8" stroke-width="4" stroke-linecap="round">
+              <line x1="252" y1="56" x2="252" y2="96"/>
+              <line x1="232" y1="76" x2="272" y2="76"/>
+              <line x1="238" y1="62" x2="266" y2="90"/>
+              <line x1="266" y1="62" x2="238" y2="90"/>
+            </g>
+
+            <!-- Onda Dinâmica Azul e Prata -->
+            <path d="M74 138C142 124 218 124 286 142C220 134 144 134 74 146V138Z" fill="#0084FF"/>
+            <path d="M110 146C165 139 222 140 272 148C222 144 166 144 110 149V146Z" fill="#CBD5E1"/>
+
+            <!-- Texto REFRIGERAÇÃO -->
+            <text x="180" y="178" text-anchor="middle" font-family="'Exo 2', sans-serif" font-weight="900" font-size="31" letter-spacing="3" fill="url(#metalSilver)">
+              REFRIGERAÇÃO
+            </text>
+          </svg>
+          <div class="gc-slogan">— Seu Conforto em Boas Mãos —</div>
+        </div>
+
+        <div class="brands-strip">
+          <small>Trabalhamos com as melhores marcas</small>
+          <div class="brands-badges">
+            <span class="brand-chip">ELGIN</span>
+            <span class="brand-chip">GREE</span>
+            <span class="brand-chip">MIDEA</span>
+            <span class="brand-chip">ELECTROLUX</span>
+            <span class="brand-chip">PHILCO</span>
+            <span class="brand-chip">AGRATTO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 1 — ESPECIALIDADES -->
+  <section id="servicos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow eyebrow-light">Soluções em Climatização</div>
+        <h2>Serviços especializados para sua casa ou empresa</h2>
+        <p>
+          Equipamentos modernos, acabamento cuidadoso e diagnóstico preciso para garantir máximo rendimento e economia de energia.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <a
+          href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20instala%C3%A7%C3%A3o%20de%20ar-condicionado."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="service-card"
+        >
+          <div>
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-tag">Padrão Técnico</span>
+            </div>
+            <h3>Instalação de Ar-Condicionado</h3>
+            <p>
+              Instalação completa de modelos Split Hi-Wall, Inverter, Cassete e Piso-Teto com tubulação isolada, vácuo no sistema e acabamento estético limpo.
+            </p>
+          </div>
+          <div class="service-link">
+            <span>Cotar instalação no WhatsApp</span>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <a
+          href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Preciso%20de%20higieniza%C3%A7%C3%A3o%20e%20limpeza%20no%20meu%20ar-condicionado."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="service-card"
+        >
+          <div>
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-tag">Saúde &amp; Eficiência</span>
+            </div>
+            <h3>Higienização &amp; Limpeza Profunda</h3>
+            <p>
+              Remoção de fungos, ácaros e sujeira acumulada na turbina, bandeja e filtros, devolvendo o ar puro e a potência original de refrigeração.
+            </p>
+          </div>
+          <div class="service-link">
+            <span>Agendar higienização no WhatsApp</span>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <a
+          href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Meu%20ar-condicionado%20precisa%20de%20manuten%C3%A7%C3%A3o%20/%20reparo."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="service-card"
+        >
+          <div>
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-tag">Diagnóstico Preciso</span>
+            </div>
+            <h3>Manutenção Preventiva e Corretiva</h3>
+            <p>
+              Solução rápida para aparelhos que não gelam, pingam água, apresentam ruídos ou falhas eletrônicas, com peças e testes com manifold.
+            </p>
+          </div>
+          <div class="service-link">
+            <span>Solicitar visita técnica</span>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <a
+          href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Gostaria%20de%20saber%20sobre%20recarga%20de%20g%C3%A1s%20ou%20atendimento%20comercial."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="service-card"
+        >
+          <div>
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-tag">Residencial &amp; Comercial</span>
+            </div>
+            <h3>Recarga de Gás &amp; Climatização Comercial</h3>
+            <p>
+              Testes de estanqueidade, recarga de fluido refrigerante (R-410A, R-32, R-22) e planos de manutenção para clínicas, lojas e escritórios.
+            </p>
+          </div>
+          <div class="service-link">
+            <span>Falar com o técnico no WhatsApp</span>
+            <span>↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 2 — GALERIA DE SERVIÇOS REAIS -->
+  <section id="galeria" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow eyebrow-light">Portfólio Real • GC Refrigeração</div>
+        <h2>Serviços executados em residências e empresas</h2>
+        <p>
+          Cuidado em cada etapa: desde a instalação da evaporadora e condensadora até a higienização técnica de sistemas Split, Cassete e Piso-Teto.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Foto 1 -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gc-split-sala.png"
+              alt="Instalação limpa de Split em ambiente residencial com boiserie"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Instalação Split Residencial</strong>
+            <span>Acabamento Limpo</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 2 -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gc-manutencao-split.png"
+              alt="Técnico da GC Refrigeração realizando manutenção em evaporadora Split"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Manutenção Técnica Split</strong>
+            <span>GC Refrigeração</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 3 -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gc-cassete.jpg"
+              alt="Manutenção e limpeza de ar-condicionado Cassete de teto"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Sistema Cassete de Teto</strong>
+            <span>Limpeza &amp; Revisão</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 4 -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gc-piso-teto.png"
+              alt="Técnico GC Climatização em manutenção de equipamento Piso-Teto"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Ar-Condicionado Piso-Teto</strong>
+            <span>Linha Comercial</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 5 -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gc-higienizacao-teto.png"
+              alt="Higienização interna com produto bactericida em evaporadora"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Higienização Bactericida</strong>
+            <span>Ar Puro &amp; Saúde</span>
+          </figcaption>
+        </figure>
+
+        <!-- Foto 6 -->
+        <figure class="gallery-card">
+          <div class="gallery-photo">
+            <img
+              src="/gc-condensadora-midea.jpg"
+              alt="Instalação de unidade condensadora Midea Inverter em varanda"
+            />
+          </div>
+          <figcaption class="gallery-caption">
+            <strong>Condensadora Midea Inverter</strong>
+            <span>Instalação Segura</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div style="text-align: center; margin-top: 38px;">
+        <a
+          href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Vi%20os%20servi%C3%A7os%20na%20p%C3%A1gina%20e%20quero%20agendar%20um%20atendimento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-blue"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+          Solicitar Atendimento Técnico
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3 — AVALIAÇÕES VERIFICADAS DO GOOGLE -->
+  <section id="avaliacoes" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow eyebrow-light">Clientes Satisfeitos</div>
+        <h2>Avaliações reais de quem já contratou</h2>
+        <p>
+          Reconhecimento pela pontualidade, receptividade, qualidade técnica e preço justo.
+        </p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="stars" aria-label="5 estrelas">★★★★★</span>
+              <span class="google-badge">Avaliação Google</span>
+            </div>
+            <p class="review-quote">
+              “Serviços excelentes, profissional de alta confiança. Recomendo sempre!!”
+            </p>
+            <div class="review-tags">
+              ✓ Receptividade, Pontualidade, Qualidade, Profissionalismo, Valor
+            </div>
+          </div>
+          <div class="review-author">
+            <strong>Stephany Santos das Chagas</strong>
+            <span>Manutenção, Limpeza e Instalação de Ar-Condicionado</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="stars" aria-label="5 estrelas">★★★★★</span>
+              <span class="google-badge">Avaliação Google</span>
+            </div>
+            <p class="review-quote">
+              “Excelente experiência! Profissional exemplar! Agradeço todo suporte! Super indico!!”
+            </p>
+            <div class="review-tags">
+              ✓ Receptividade, Pontualidade, Qualidade, Profissionalismo, Valor
+            </div>
+          </div>
+          <div class="review-author">
+            <strong>Hosana Marques</strong>
+            <span>Serviços de Ar-Condicionado</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 4 — CHAMADA PARA ORÇAMENTO DIRETO -->
+  <section id="atendimento" class="section section-alt">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <div class="eyebrow">Atendimento Ágil • Belém &amp; Região</div>
+          <h2>Precisa instalar, limpar ou consertar seu ar-condicionado?</h2>
+          <p>
+            Fale diretamente com a equipe da <strong>GC Refrigeração</strong> pelo WhatsApp, informe o modelo ou problema do seu aparelho e receba seu orçamento rápido e transparente.
+          </p>
+
+          <div class="cta-highlights">
+            <span class="cta-chip">📞 (91) 98300-4024</span>
+            <span class="cta-chip">❄ Atendimento Residencial e Comercial</span>
+          </div>
+
+          <a
+            href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Vi%20a%20p%C3%A1gina%20de%20voc%C3%AAs%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-blue"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+            Chamar no WhatsApp Agora
+          </a>
+        </div>
+
+        <div class="cta-side-card">
+          <div class="eyebrow" style="margin-bottom: 12px;">Seu Conforto em Boas Mãos</div>
+          <h3>Agende sua visita</h3>
+          <p>
+            Clique abaixo para iniciar uma conversa direta no WhatsApp e consultar horários disponíveis para atendimento.
+          </p>
+          <a
+            href="https://wa.me/5591983004024?text=Ol%C3%A1%2C%20GC%20Refrigera%C3%A7%C3%A3o!%20Vi%20a%20p%C3%A1gina%20de%20voc%C3%AAs%20e%20gostaria%20de%20consultar%20hor%C3%A1rios%20dispon%C3%ADveis."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-blue"
+            style="width: 100%;"
+          >
+            Consultar Disponibilidade ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        Página ativa via <strong>ClienteNoZap</strong> • GC Refrigeração
+      </div>
+      <button type="button" onclick="compartilharPagina()" class="btn-share">
+        Compartilhar Página ↗
+      </button>
+    </div>
+  </footer>
+
+  <div id="toast-copy" class="toast-copy">✓ Link da página copiado!</div>
+
+  <script>
+    function compartilharPagina() {
+      const url = window.location.href;
+      if (navigator.share) {
+        navigator.share({
+          title: 'GC Refrigeração | Instalação e Manutenção de Ar-Condicionado',
+          text: 'Seu conforto em boas mãos. Instalação, manutenção e higienização de ar-condicionado em Belém — PA.',
+          url: url
+        }).catch(() => {});
+        return;
+      }
+
+      const inputTemp = document.createElement('input');
+      inputTemp.value = url;
+      document.body.appendChild(inputTemp);
+      inputTemp.select();
+      document.execCommand('copy');
+      document.body.removeChild(inputTemp);
+
+      const toast = document.getElementById('toast-copy');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+  </script>
+</body>
+</html>
