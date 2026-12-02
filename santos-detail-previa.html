@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santos Detail | Higienização Interna &amp; Estética Automotiva • Ananindeua — PA</title>
+  <meta name="description" content="Santos Detail em Ananindeua — PA. Higienização Interna Completa (R$ 600 • 4h a 6h) com ozônio e hidratação do couro, linha de cuidados em casa e agendamento com hora marcada no WhatsApp." />
+
+  <!-- Google Fonts: Oswald, Manrope & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    function usarFallbackImagem(img) {
+      if (!img || img.dataset.fallbackApplied) return;
+      img.dataset.fallbackApplied = '1';
+      if (img.dataset.fallback) {
+        img.src = img.dataset.fallback;
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-dark: #090C10;
+      --bg-surface: #11161F;
+      --bg-card: #161D29;
+      --bg-light: #F4F6F9;
+      --bg-light-alt: #EAEFF5;
+      --ink-light: #F8FAFC;
+      --ink-muted-dark: #94A3B8;
+      --ink-dark: #0F172A;
+      --ink-muted-light: #475569;
+      --accent-gold: #D9A441;
+      --accent-gold-dark: #B58222;
+      --accent-cyan: #38BDF8;
+      --accent-cyan-dark: #0284C7;
+      --zap-green: #16A34A;
+      --zap-green-hover: #15803D;
+      --border-dark: rgba(148, 163, 184, 0.16);
+      --border-light: #DCE3EC;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--ink-dark);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, .font-detail {
+      font-family: 'Oswald', 'Manrope', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+    }
+
+    h3, .font-display {
+      font-family: 'Manrope', sans-serif;
+      letter-spacing: -0.025em;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Topbar */
+    .topbar {
+      background: #05070A;
+      color: #CBD5E1;
+      font-size: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .topbar-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22C55E;
+      margin-right: 6px;
+    }
+
+    .topbar a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .topbar a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    .header {
+      background: rgba(9, 12, 16, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(217, 164, 65, 0.22);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+      cursor: pointer;
+    }
+
+    .brand-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #1A2332 0%, #0B0F17 100%);
+      border: 1.5px solid var(--accent-gold);
+      display: grid;
+      place-items: center;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--accent-gold);
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(217, 164, 65, 0.22);
+    }
+
+    .brand-title {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: var(--white);
+    }
+
+    .brand-sub {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-gold);
+      margin-top: 3px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 24px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    @media (min-width: 840px) {
+      .nav-links { display: flex; }
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #CBD5E1;
+      transition: color 0.2s;
+      cursor: pointer;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    /* Botões */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.22s ease;
+    }
+
+    .btn-zap {
+      background: var(--zap-green);
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.32);
+    }
+
+    .btn-zap:hover {
+      background: var(--zap-green-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-gold-dark) 100%);
+      color: #090C10;
+      box-shadow: 0 10px 24px rgba(217, 164, 65, 0.28);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 13px;
+    }
+
+    /* Hero Automotivo Premium */
+    .hero {
+      padding: 58px 0 72px;
+      background:
+        radial-gradient(circle at 85% 18%, rgba(217, 164, 65, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(56, 189, 248, 0.12) 0%, transparent 50%),
+        linear-gradient(180deg, #090C10 0%, #101622 100%);
+      color: var(--ink-light);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 940px) {
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(217, 164, 65, 0.15);
+      border: 1px solid rgba(217, 164, 65, 0.4);
+      color: #FCD34D;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-light {
+      background: #FEF3C7;
+      border-color: #FDE68A;
+      color: #92400E;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.6vw, 3.55rem);
+      line-height: 1.06;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--accent-gold);
+    }
+
+    .hero-lead {
+      font-size: 16.5px;
+      color: #CBD5E1;
+      max-width: 585px;
+      margin-bottom: 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 7px 13px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #F1F5F9;
+      text-decoration: none;
+    }
+
+    .hero-pill:hover {
+      border-color: var(--accent-gold);
+    }
+
+    /* Card Destaque Serviço Principal no Hero */
+    .featured-offer-card {
+      background: var(--bg-card);
+      border: 1.5px solid rgba(217, 164, 65, 0.45);
+      border-radius: 26px;
+      padding: 18px;
+      box-shadow: 0 28px 56px rgba(0, 0, 0, 0.55);
+    }
+
+    .featured-offer-card img {
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+      border-radius: 18px;
+      display: block;
+      margin-bottom: 16px;
+    }
+
+    .offer-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .offer-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #FCD34D;
+      background: rgba(217, 164, 65, 0.15);
+      padding: 4px 10px;
+      border-radius: 7px;
+    }
+
+    .offer-time {
+      font-size: 12px;
+      font-weight: 700;
+      color: #7DD3FC;
+    }
+
+    .featured-offer-card h2 {
+      font-size: 26px;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .featured-offer-card p {
+      font-size: 13.5px;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+    }
+
+    .price-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(9, 12, 16, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .price-box strong {
+      font-family: 'Manrope', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent-gold);
+      line-height: 1;
+    }
+
+    /* Faixa de Pilares */
+    .pillars {
+      background: var(--accent-gold);
+      color: #090C10;
+      padding: 18px 0;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .pillars-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .pillar-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .pillar-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(9, 12, 16, 0.14);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Seções Gerais */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-light-alt);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 44px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2rem, 3.8vw, 2.85rem);
+      line-height: 1.08;
+      margin-bottom: 12px;
+      color: var(--ink-dark);
+    }
+
+    .section-header p {
+      color: var(--ink-muted-light);
+      font-size: 15.5px;
+    }
+
+    /* Detalhamento do Serviço Principal */
+    .service-detail-card {
+      background: var(--white);
+      border: 1.5px solid var(--border-light);
+      border-radius: 26px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 880px) {
+      .service-detail-card {
+        padding: 40px;
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 20px 0 24px;
+    }
+
+    @media (min-width: 560px) {
+      .checklist-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .check-item {
+      background: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .summary-panel {
+      background: var(--bg-dark);
+      color: var(--white);
+      border-radius: 22px;
+      padding: 28px;
+      border: 1px solid rgba(217, 164, 65, 0.35);
+    }
+
+    .summary-panel small {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #FCD34D;
+      font-weight: 700;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .summary-price {
+      font-family: 'Manrope', sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--accent-gold);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .summary-meta {
+      font-size: 13.5px;
+      color: #CBD5E1;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    /* Antes e Depois Interativo (Mesmo Banco / Mesmo Cenário) + Bastidores */
+    .ba-showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (min-width: 920px) {
+      .ba-showcase-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+    }
+
+    .ba-interactive-card {
+      background: var(--bg-dark);
+      color: var(--white);
+      border: 1.5px solid rgba(217, 164, 65, 0.38);
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: 0 22px 46px rgba(15, 23, 42, 0.14);
+    }
+
+    .ba-stage {
+      position: relative;
+      width: 100%;
+      height: 360px;
+      border-radius: 18px;
+      overflow: hidden;
+      user-select: none;
+      touch-action: pan-y;
+      cursor: ew-resize;
+      background: #11161F;
+    }
+
+    @media (min-width: 600px) {
+      .ba-stage {
+        height: 410px;
+      }
+    }
+
+    .ba-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    /* Camada "Antes" simulando sujeira/marcas no mesmo banco antes da extração */
+    .ba-layer-before {
+      filter: contrast(0.92) brightness(0.76) saturate(0.62) sepia(0.22);
+    }
+
+    .ba-layer-before::after {
+      content: "";
+    }
+
+    .ba-after-wrapper {
+      position: absolute;
+      inset: 0;
+      width: 50%;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .ba-layer-after {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.06) brightness(1.03) saturate(1.08);
+    }
+
+    .ba-badge {
+      position: absolute;
+      top: 14px;
+      z-index: 4;
+      font-family: 'Manrope', sans-serif;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      padding: 5px 11px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    .ba-badge-before {
+      left: 14px;
+      background: rgba(9, 12, 16, 0.85);
+      color: #FCD34D;
+      border: 1px solid rgba(252, 211, 77, 0.45);
+    }
+
+    .ba-badge-after {
+      right: 14px;
+      background: rgba(22, 163, 74, 0.92);
+      color: var(--white);
+    }
+
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: var(--accent-gold);
+      transform: translateX(-50%);
+      z-index: 5;
+      pointer-events: none;
+      box-shadow: 0 0 14px rgba(0, 0, 0, 0.65);
+    }
+
+    .ba-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      color: #090C10;
+      border: 3px solid var(--white);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+      display: grid;
+      place-items: center;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      z-index: 6;
+      pointer-events: none;
+    }
+
+    .ba-range-input {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 7;
+      margin: 0;
+    }
+
+    .ba-caption-box {
+      padding: 16px 6px 4px;
+    }
+
+    .ba-caption-line {
+      font-size: 13.5px;
+      color: #E2E8F0;
+      margin-bottom: 6px;
+    }
+
+    .ba-caption-line strong {
+      color: var(--accent-gold);
+    }
+
+    .ba-drag-hint {
+      font-size: 12px;
+      color: #94A3B8;
+      font-weight: 600;
+    }
+
+    .process-column {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .process-video-card {
+      background: var(--bg-dark);
+      color: var(--white);
+      border: 1.5px solid rgba(217, 164, 65, 0.35);
+      border-radius: 22px;
+      padding: 16px;
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+    }
+
+    .process-video-card video {
+      width: 100%;
+      max-height: 270px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+      background: #05070A;
+      margin-bottom: 12px;
+    }
+
+    .process-video-caption {
+      font-size: 13px;
+      color: #CBD5E1;
+    }
+
+    .process-video-caption strong {
+      color: var(--accent-gold);
+      display: block;
+      font-size: 14.5px;
+      margin-bottom: 4px;
+    }
+
+    .process-card {
+      background: var(--white);
+      border: 1.5px solid var(--border-light);
+      border-radius: 20px;
+      padding: 20px 22px;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    .process-step {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: #92400E;
+      background: #FEF3C7;
+      padding: 3px 9px;
+      border-radius: 7px;
+      margin-bottom: 8px;
+    }
+
+    .process-card h3 {
+      font-size: 17.5px;
+      color: var(--ink-dark);
+      margin-bottom: 6px;
+    }
+
+    .process-card p {
+      font-size: 13.8px;
+      color: var(--ink-muted-light);
+    }
+
+    /* Linha de Produtos (Loja em Casa) */
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 600px) {
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 980px) {
+      .products-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .product-card {
+      background: var(--white);
+      border: 1.5px solid var(--border-light);
+      border-radius: 20px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-gold);
+      box-shadow: 0 16px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    .product-num {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #92400E;
+      background: #FEF3C7;
+      padding: 3px 9px;
+      border-radius: 7px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .product-card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: var(--ink-dark);
+    }
+
+    .product-card p {
+      font-size: 13.5px;
+      color: var(--ink-muted-light);
+      margin-bottom: 16px;
+    }
+
+    .product-cta {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--zap-green-hover);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid var(--bg-light);
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1.5px solid var(--border-light);
+      border-radius: 18px;
+      padding: 20px 24px;
+    }
+
+    .faq-item h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+      color: var(--ink-dark);
+    }
+
+    .faq-item p {
+      font-size: 14px;
+      color: var(--ink-muted-light);
+    }
+
+    /* Seção de Agendamento / Orçamento Direto */
+    .quote-section {
+      background: var(--bg-dark);
+      color: var(--white);
+      padding: 74px 0;
+    }
+
+    .quote-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .quote-grid { grid-template-columns: 1fr 1.05fr; }
+    }
+
+    .quote-info h2 {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      line-height: 1.06;
+      margin: 12px 0 16px;
+    }
+
+    .quote-info p {
+      color: #CBD5E1;
+      font-size: 15.5px;
+      margin-bottom: 24px;
+    }
+
+    .quote-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .quote-highlights small {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #FCD34D;
+      margin-bottom: 4px;
+    }
+
+    .quote-highlights strong {
+      font-size: 14px;
+      color: var(--white);
+    }
+
+    .quote-box {
+      background: var(--white);
+      color: var(--ink-dark);
+      border-radius: 26px;
+      padding: 30px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .quote-box.pulse-focus {
+      box-shadow: 0 0 0 6px rgba(217, 164, 65, 0.55), 0 25px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted-light);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1.5px solid #D6D3CB;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14.5px;
+      color: var(--ink-dark);
+      background: #FAFAF8;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent-gold-dark);
+      background: var(--white);
+    }
+
+    .lgpd-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted-light);
+      margin: 14px 0 18px;
+      cursor: pointer;
+    }
+
+    .lgpd-check input {
+      margin-top: 3px;
+    }
+
+    .feedback-envio {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #ECFDF5;
+      border: 1px solid #A7F3D0;
+      color: #065F46;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .feedback-envio a {
+      color: #047857;
+      font-weight: 800;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .footer {
+      background: #05070A;
+      color: #94A3B8;
+      padding: 28px 0;
+      font-size: 12.5px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer strong {
+      color: var(--white);
+    }
+
+    .footer a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><span class="topbar-dot"></span><strong>Santos Detail • Ananindeua — PA</strong> — Curadoria e Estética Automotiva com Hora Marcada</span>
+      <span>Instagram: <a href="https://instagram.com/santosdetail_ananindeua" target="_blank" rel="noopener noreferrer">@santosdetail_ananindeua</a> • WhatsApp: <a href="https://wa.me/5591999175479" target="_blank" rel="noopener noreferrer">(91) 99917-5479</a></span>
+    </div>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="javascript:void(0)" onclick="irParaSecao(event, 'topo')" class="brand">
+        <div class="brand-badge">SD</div>
+        <div>
+          <div class="brand-title">Santos Detail</div>
+          <div class="brand-sub">Estética Automotiva • Ananindeua — PA</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação da página">
+        <a href="javascript:void(0)" onclick="irParaSecao(event, 'higienizacao')">Higienização</a>
+        <a href="javascript:void(0)" onclick="irParaSecao(event, 'antes-depois')">Antes &amp; Depois</a>
+        <a href="javascript:void(0)" onclick="irParaSecao(event, 'produtos')">Cuidado em Casa</a>
+        <a href="javascript:void(0)" onclick="irParaSecao(event, 'agendamento', true)">Agendar no Zap</a>
+      </nav>
+
+      <button type="button" onclick="selecionarSolicitacao('Agendamento — Higienização Interna Completa (R$ 600 • 4h a 6h)')" class="btn btn-zap btn-sm">
+        Agendar no Zap ↗
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO PRINCIPAL -->
+  <section id="topo" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Especialista em Estética Automotiva • Ananindeua — PA</div>
+        <h1>
+          A cabine do seu carro tratada com precisão cirúrgica e <span>cara de zero km.</span>
+        </h1>
+        <p class="hero-lead">
+          Na <strong>Santos Detail</strong>, cada centímetro do interior recebe método técnico, produtos de alta performance e respeito total aos materiais do veículo — de carros de família a projetos exigentes — com <strong>hora marcada</strong> em <strong>Ananindeua — PA</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" onclick="selecionarSolicitacao('Agendar Higienização Interna Completa — R$ 600 (4h a 6h)')" class="btn btn-zap">
+            Reservar Meu Horário no WhatsApp ↗
+          </button>
+          <button type="button" onclick="irParaSecao(event, 'produtos')" class="btn btn-outline-light">
+            Conhecer Linha de Cuidado ↓
+          </button>
+        </div>
+
+        <div class="hero-meta">
+          <span class="hero-pill">🕒 Vagas Limitadas por Dia</span>
+          <a href="https://instagram.com/santosdetail_ananindeua" target="_blank" rel="noopener noreferrer" class="hero-pill">
+            📸 @santosdetail_ananindeua
+          </a>
+          <a href="https://wa.me/5591999175479" target="_blank" rel="noopener noreferrer" class="hero-pill">
+            💬 (91) 99917-5479
+          </a>
+        </div>
+      </div>
+
+      <!-- Card Destaque do Serviço Principal no Hero -->
+      <div class="featured-offer-card">
+        <img
+          src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=900&q=80"
+          alt="Interior automotivo higienizado e hidratado pela Santos Detail"
+        />
+        <div class="offer-top-row">
+          <span class="offer-tag">Protocolo Principal</span>
+          <span class="offer-time">⏱ Dedicação técnica: 4h a 6h</span>
+        </div>
+        <h2>Higienização Interna Completa</h2>
+        <p>
+          Extração profunda, descontaminação e acabamento fino em bancos, teto, carpete, painel, portas e ar-condicionado, com <strong>ozônio</strong> e <strong>hidratação do couro</strong> inclusos.
+        </p>
+        <div class="price-box">
+          <strong>R$ 600</strong>
+          <button type="button" onclick="selecionarSolicitacao('Higienização Interna Completa — R$ 600 (Ozônio + Hidratação do Couro)')" class="btn btn-gold btn-sm">
+            Garantir Vaga ↗
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAIXA DE PILARES -->
+  <div class="pillars">
+    <div class="container pillars-grid">
+      <div class="pillar-item">
+        <span class="pillar-icon">✦</span>
+        <span>Ozônio e nutrição do couro inclusos</span>
+      </div>
+      <div class="pillar-item">
+        <span class="pillar-icon">R$</span>
+        <span>Serviço completo por R$ 600 (4h a 6h)</span>
+      </div>
+      <div class="pillar-item">
+        <span class="pillar-icon">🧴</span>
+        <span>Linha profissional para manter em casa</span>
+      </div>
+      <div class="pillar-item">
+        <span class="pillar-icon">✓</span>
+        <span>Atendimento exclusivo com hora marcada</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DETALHAMENTO DO SERVIÇO PRINCIPAL -->
+  <section id="higienizacao" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow eyebrow-light">Expertise &amp; Método</div>
+        <h2>Por que a Higienização Interna da Santos Detail entrega outro nível</h2>
+        <p>
+          Limpeza superficial disfarça o problema; tratamento técnico devolve saúde ao ar da cabine, preserva texturas originais e eleva o padrão de quem entra no carro.
+        </p>
+      </div>
+
+      <div class="service-detail-card">
+        <div>
+          <span class="offer-tag" style="background:#FEF3C7; color:#92400E;">Tratamento Técnico da Cabine</span>
+          <h3 style="font-size: 24px; margin-top: 10px;">Até 6 horas de atenção minuciosa em cada detalhe interno</h3>
+          <p style="font-size: 14.5px; color: var(--ink-muted-light); margin-top: 8px;">
+            Indicado para quem exige padrão elevado no dia a dia, viaja com família ou pets, busca eliminar odores impregnados ou deseja valorizar o carro antes de trocar ou vender.
+          </p>
+
+          <div class="checklist-grid">
+            <div class="check-item">✓ Bancos (tecido ou couro) tratados</div>
+            <div class="check-item">✓ Teto e forração sem encharcar</div>
+            <div class="check-item">✓ Carpete e assoalho higienizados</div>
+            <div class="check-item">✓ Painel, difusores e portas detalhados</div>
+            <div class="check-item">✓ Higienização do ar-condicionado</div>
+            <div class="check-item">✓ Oxi-sanitização com ozônio</div>
+            <div class="check-item">✓ Hidratação do couro inclusa</div>
+            <div class="check-item">✓ Toque acetinado, zero aspecto oleoso</div>
+          </div>
+
+          <button type="button" onclick="selecionarSolicitacao('Higienização Interna Completa — R$ 600 (4h a 6h)')" class="btn btn-zap">
+            Agendar Tratamento Completo (R$ 600) ↗
+          </button>
+        </div>
+
+        <div class="summary-panel">
+          <small>Pacote Completo • Sem Atalhos</small>
+          <div class="summary-price">R$ 600</div>
+          <div class="summary-meta">
+            Execução estimada: <strong>4h a 6h</strong> de processo contínuo<br />
+            Base em <strong>Ananindeua — PA</strong> • <strong>Hora marcada</strong>
+          </div>
+          <p style="font-size: 13.5px; color: #CBD5E1; margin-bottom: 18px;">
+            Agenda organizada com antecedência pelo WhatsApp para que o veículo tenha o tempo exato de execução e secagem segura.
+          </p>
+          <button type="button" onclick="selecionarSolicitacao('Consultar disponibilidade de data para Higienização Interna Completa (R$ 600)')" class="btn btn-gold" style="width: 100%;">
+            Ver Horários com a Santos Detail ↗
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANTES E DEPOIS INTERATIVO + PROCESSO DE EXECUÇÃO -->
+  <section id="antes-depois" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow eyebrow-light">Comparativo Interativo &amp; Processo</div>
+        <h2>Mesmo banco, mesmo cenário: arraste e veja a recuperação</h2>
+        <p>
+          Sem troca de carro nem cenário diferente: arraste a seta dourada para comparar o estado inicial do banco com o acabamento limpo e tratado da Santos Detail.
+        </p>
+      </div>
+
+      <div class="ba-showcase-grid">
+        <!-- Slider Interativo Antes & Depois (fotos locais do GitHub: ./antes-banco.jpg e ./depois-banco.jpg) -->
+        <div class="ba-interactive-card">
+          <div id="ba-stage" class="ba-stage">
+            <!-- Imagem base: ANTES (subir como ./antes-banco.jpg na mesma pasta do index.html) -->
+            <img
+              id="img-antes-banco"
+              src="./antes-banco.jpg"
+              data-fallback="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80"
+              onerror="usarFallbackImagem(this)"
+              alt="Banco automotivo antes da higienização profunda e extração"
+              class="ba-layer ba-layer-before"
+            />
+
+            <!-- Recorte dinâmico: DEPOIS (subir como ./depois-banco.jpg na mesma pasta do index.html) -->
+            <div id="ba-after-wrapper" class="ba-after-wrapper">
+              <img
+                id="img-depois-banco"
+                src="./depois-banco.jpg"
+                data-fallback="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80"
+                onerror="usarFallbackImagem(this)"
+                alt="Mesmo banco automotivo após higienização profunda, ozônio e acabamento"
+                class="ba-layer-after"
+              />
+            </div>
+
+            <span class="ba-badge ba-badge-before">Antes</span>
+            <span class="ba-badge ba-badge-after">Depois</span>
+
+            <div id="ba-divider" class="ba-divider"></div>
+            <div id="ba-handle" class="ba-handle" aria-hidden="true">↔</div>
+
+            <input
+              type="range"
+              id="ba-slider"
+              class="ba-range-input"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="Arraste para comparar antes e depois do banco automotivo"
+              oninput="atualizarSliderAntesDepois(this.value)"
+            />
+          </div>
+
+          <div class="ba-caption-box">
+            <div class="ba-caption-line">
+              <strong>Antes:</strong> Marcas de uso, sujidade impregnada e perda de viço na superfície.
+            </div>
+            <div class="ba-caption-line">
+              <strong>Depois:</strong> Tecido/couro tratado, higienizado e com acabamento uniforme.
+            </div>
+            <div class="ba-drag-hint">
+              ↔ Arraste a seta dourada para a esquerda ou direita para comparar na mesma foto (arquivos: <code>antes-banco.jpg</code> e <code>depois-banco.jpg</code>).
+            </div>
+          </div>
+        </div>
+
+        <!-- Vídeo Real do Processo + Etapas de Execução -->
+        <div class="process-column">
+          <div class="process-video-card">
+            <video controls playsinline preload="metadata" poster="./antes-banco.jpg">
+              <source src="./higienizacao-processo.mp4" type="video/mp4" />
+              Seu navegador não suporta reprodução de vídeo HTML5.
+            </video>
+            <div class="process-video-caption">
+              <strong>Bastidores reais do trabalho no banco</strong>
+              Suba o vídeo como <code>higienizacao-processo.mp4</code> na mesma pasta do HTML para exibir o processo de higienização na página.
+            </div>
+          </div>
+
+          <div class="process-card">
+            <span class="process-step">Etapa 01 • Ação Direta</span>
+            <h3>Aplicação controlada e extração profunda</h3>
+            <p>
+              Trabalhamos com espuma/solução adequada ao material e extração por sucção para soltar e remover sujeiras encravadas sem encharcar a espuma interna do banco.
+            </p>
+          </div>
+
+          <div class="process-card">
+            <span class="process-step">Etapa 02 • Sanidade &amp; Proteção</span>
+            <h3>Ozônio + hidratação do couro no mesmo protocolo</h3>
+            <p>
+              Combate odores e microrganismos na cabine e devolve maciez ao couro com acabamento limpo e natural — sem deixar toque pegajoso ou brilho artificial.
+            </p>
+          </div>
+
+          <div class="process-card">
+            <span class="process-step">Etapa 03 • Padrão de Entrega</span>
+            <h3>4h a 6h com hora marcada para você rodar tranquilo</h3>
+            <p>
+              Cada veículo tem seu horário reservado em <strong>Ananindeua — PA</strong> para execução criteriosa, conferência de detalhes e entrega com padrão de estética automotiva.
+            </p>
+          </div>
+
+          <button type="button" onclick="selecionarSolicitacao('Quero agendar a Higienização Interna Completa (R$ 600 • 4h a 6h)')" class="btn btn-zap">
+            Agendar Minha Vaga no WhatsApp ↗
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINHA DE PRODUTOS (LOJA EM CASA) -->
+  <section id="produtos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow eyebrow-light">Linha de Produtos • Cuidado em Casa</div>
+        <h2>Prolongue o padrão de estética do seu carro entre os serviços</h2>
+        <p>
+          Os mesmos critérios de cuidado que aplicamos na oficina, agora acessíveis para a sua rotina. Clique na linha desejada e consulte o valor direto no WhatsApp.
+        </p>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card" onclick="selecionarSolicitacao('Consultar preço — Shampoo, ceras e selantes')">
+          <div>
+            <span class="product-num">LINHA 01</span>
+            <h3>Shampoo, Ceras e Selantes</h3>
+            <p>
+              Lavagem técnica e proteção de superfície para manter o brilho, a profundidade da cor e a repelência no dia a dia.
+            </p>
+          </div>
+          <div class="product-cta">
+            <span>Perguntar preço no Zap</span>
+            <span>↗</span>
+          </div>
+        </article>
+
+        <article class="product-card" onclick="selecionarSolicitacao('Consultar preço — Limpadores internos')">
+          <div>
+            <span class="product-num">LINHA 02</span>
+            <h3>Limpadores Internos</h3>
+            <p>
+              Fórmulas seguras para preservar painéis, plásticos, estofados e superfícies internas sem ressecar ou manchar.
+            </p>
+          </div>
+          <div class="product-cta">
+            <span>Perguntar preço no Zap</span>
+            <span>↗</span>
+          </div>
+        </article>
+
+        <article class="product-card" onclick="selecionarSolicitacao('Consultar preço — Microfibras e aplicadores')">
+          <div>
+            <span class="product-num">LINHA 03</span>
+            <h3>Microfibras e Aplicadores</h3>
+            <p>
+              Toalhas de microfibra de alta absorção e espumas adequadas para cuidar de pinturas, telas e acabamentos delicados.
+            </p>
+          </div>
+          <div class="product-cta">
+            <span>Perguntar preço no Zap</span>
+            <span>↗</span>
+          </div>
+        </article>
+
+        <article class="product-card" onclick="selecionarSolicitacao('Consultar preço — Rodas e pneus')">
+          <div>
+            <span class="product-num">LINHA 04</span>
+            <h3>Rodas e Pneus</h3>
+            <p>
+              Soluções para limpeza detalhada de rodas e caixas de roda, devolvendo acabamento impecável aos pneus.
+            </p>
+          </div>
+          <div class="product-cta">
+            <span>Perguntar preço no Zap</span>
+            <span>↗</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS FREQUENTES -->
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow eyebrow-light">Dúvidas Rápidas</div>
+        <h2>Perguntas frequentes</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Por que a Higienização Interna Completa custa R$ 600 e leva de 4h a 6h?</h3>
+          <p>
+            Porque não é uma limpeza expressa: o processo inclui tratamento completo da cabine, <strong>oxi-sanitização com ozônio</strong>, <strong>hidratação do couro</strong> e tempo técnico de execução para entregar acabamento seguro e duradouro.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>Como funciona o atendimento com hora marcada?</h3>
+          <p>
+            Cada agendamento é combinado previamente pelo WhatsApp <strong>(91) 99917-5479</strong> para reservar a janela ideal e garantir foco total no seu veículo em <strong>Ananindeua — PA</strong>.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>Posso adquirir produtos para cuidar do meu carro em casa?</h3>
+          <p>
+            Sim! Trabalhamos com shampoo, ceras e selantes, limpadores internos, microfibras e aplicadores, além de itens para rodas e pneus. Toque na linha desejada para consultar preço e disponibilidade no WhatsApp.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO DE AGENDAMENTO / ORÇAMENTO DIRETO NO WHATSAPP -->
+  <section id="agendamento" class="quote-section">
+    <div class="container quote-grid">
+      <div class="quote-info">
+        <div class="eyebrow">Atendimento Direto • Hora Marcada</div>
+        <h2>Garanta seu horário ou peça sua linha de cuidado no WhatsApp</h2>
+        <p>
+          Informe seu nome, WhatsApp e o que você busca (Higienização Interna Completa por R$ 600, melhor dia/horário ou produtos para casa). A mensagem segue pronta para o WhatsApp da <strong>Santos Detail</strong>.
+        </p>
+
+        <div class="quote-highlights">
+          <div>
+            <small>WhatsApp Oficial</small>
+            <strong>(91) 99917-5479</strong>
+          </div>
+          <div>
+            <small>Instagram &amp; Região</small>
+            <strong>@santosdetail_ananindeua • PA</strong>
+          </div>
+        </div>
+      </div>
+
+      <div id="box-formulario" class="quote-box">
+        <h3 style="font-size: 21px; margin-bottom: 4px;">Chamar Santos Detail no WhatsApp</h3>
+        <p style="font-size: 13px; color: var(--ink-muted-light); margin-bottom: 18px;">
+          Atendimento com hora marcada • Resposta direta pelo WhatsApp
+        </p>
+
+        <form onsubmit="enviarPedidoSantosDetail(event)">
+          <div class="form-group">
+            <label for="cli-nome">Seu Nome *</label>
+            <input type="text" id="cli-nome" class="form-control" required placeholder="Ex: Marcelo Almeida" />
+          </div>
+
+          <div class="form-group">
+            <label for="cli-zap">Seu WhatsApp (com DDD) *</label>
+            <input type="tel" id="cli-zap" class="form-control" required maxlength="15" oninput="mascaraZap(this)" placeholder="(91) 98888-7777" />
+          </div>
+
+          <div class="form-group">
+            <label for="cli-servico">Serviço, data desejada ou produto *</label>
+            <input type="text" id="cli-servico" class="form-control" required placeholder="Ex: Higienização Interna Completa (R$ 600) — melhor dia/horário" />
+          </div>
+
+          <label class="lgpd-check">
+            <input type="checkbox" required checked />
+            <span>Concordo em enviar meu contato para agendamento ou orçamento com a <strong>Santos Detail</strong> (LGPD).</span>
+          </label>
+
+          <button type="submit" class="btn btn-zap" style="width: 100%; padding: 15px; font-size: 15px;">
+            Enviar e Abrir no WhatsApp ↗
+          </button>
+
+          <div id="feedback-envio" class="feedback-envio">
+            ✓ Solicitação registrada! Abrindo o WhatsApp da Santos Detail... <br />
+            <a id="link-reserva-zap" href="#" target="_blank" rel="noopener noreferrer">Clique aqui caso não tenha aberto automaticamente</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Santos Detail</strong> • Ananindeua — PA • Atendimento com hora marcada • <a href="https://instagram.com/santosdetail_ananindeua" target="_blank" rel="noopener noreferrer">@santosdetail_ananindeua</a>
+      </div>
+      <div>
+        Prévia criada pela <strong>Vitally Studio</strong> • Um serviço do <strong>Grupo Vitally</strong> (<strong>ClienteNoZap</strong>)
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const SANTOS_DETAIL_WHATSAPP = '5591999175479';
+
+    function atualizarSliderAntesDepois(valor) {
+      const pct = Math.max(0, Math.min(100, Number(valor)));
+      const wrapper = document.getElementById('ba-after-wrapper');
+      const divider = document.getElementById('ba-divider');
+      const handle = document.getElementById('ba-handle');
+      const slider = document.getElementById('ba-slider');
+
+      if (wrapper) wrapper.style.width = pct + '%';
+      if (divider) divider.style.left = pct + '%';
+      if (handle) handle.style.left = pct + '%';
+      if (slider && Number(slider.value) !== pct) slider.value = pct;
+    }
+
+    (function initSliderDrag() {
+      const stage = document.getElementById('ba-stage');
+      if (!stage) return;
+
+      let arrastando = false;
+
+      function calcularPorcentagem(clientX) {
+        const rect = stage.getBoundingClientRect();
+        if (!rect.width) return 50;
+        const posX = clientX - rect.left;
+        return Math.round((posX / rect.width) * 100);
+      }
+
+      stage.addEventListener('pointerdown', (e) => {
+        arrastando = true;
+        atualizarSliderAntesDepois(calcularPorcentagem(e.clientX));
+      });
+
+      window.addEventListener('pointermove', (e) => {
+        if (!arrastando) return;
+        atualizarSliderAntesDepois(calcularPorcentagem(e.clientX));
+      });
+
+      window.addEventListener('pointerup', () => {
+        arrastando = false;
+      });
+    })();
+
+    function irParaSecao(event, idSecao, destacarFormulario = false) {
+      if (event) event.preventDefault();
+      const alvo = document.getElementById(idSecao);
+      if (!alvo) return;
+      alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+      if (destacarFormulario) {
+        const box = document.getElementById('box-formulario');
+        if (box) {
+          box.classList.remove('pulse-focus');
+          void box.offsetWidth;
+          box.classList.add('pulse-focus');
+        }
+      }
+    }
+
+    function mascaraZap(input) {
+      let v = input.value.replace(/\D/g, '').slice(0, 11);
+      if (v.length > 6) {
+        input.value = `(${v.slice(0, 2)}) ${v.slice(2, 7)}-${v.slice(7)}`;
+      } else if (v.length > 2) {
+        input.value = `(${v.slice(0, 2)}) ${v.slice(2)}`;
+      } else if (v.length > 0) {
+        input.value = `(${v}`;
+      }
+    }
+
+    function selecionarSolicitacao(descricao) {
+      const campo = document.getElementById('cli-servico');
+      const box = document.getElementById('box-formulario');
+      if (campo) {
+        campo.value = descricao;
+      }
+      if (box) {
+        box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        box.classList.remove('pulse-focus');
+        void box.offsetWidth;
+        box.classList.add('pulse-focus');
+        const campoNome = document.getElementById('cli-nome');
+        if (campoNome) setTimeout(() => campoNome.focus(), 450);
+      }
+    }
+
+    function enviarPedidoSantosDetail(e) {
+      e.preventDefault();
+      const nome = document.getElementById('cli-nome').value.trim();
+      const zap = document.getElementById('cli-zap').value.trim();
+      const pedido = document.getElementById('cli-servico').value.trim();
+
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({
+          type: 'CLIENTENOZAP_ORCAMENTO',
+          direto: true,
+          nome: nome,
+          whatsapp: zap,
+          servico: pedido
+        }, '*');
+      }
+
+      const mensagem = encodeURIComponent(
+        `Olá *Santos Detail*! Vim pela prévia de vocês no ClienteNoZap.\n\n` +
+        `*Meu nome:* ${nome}\n` +
+        `*Meu WhatsApp:* ${zap}\n` +
+        `*Solicitação:* ${pedido}\n\n` +
+        `Gostaria de ver horários disponíveis / mais detalhes!`
+      );
+      const urlWhatsApp = `https://wa.me/${SANTOS_DETAIL_WHATSAPP}?text=${mensagem}`;
+
+      const feedback = document.getElementById('feedback-envio');
+      const linkReserva = document.getElementById('link-reserva-zap');
+      if (linkReserva) linkReserva.href = urlWhatsApp;
+      if (feedback) feedback.style.display = 'block';
+
+      window.open(urlWhatsApp, '_blank', 'noopener,noreferrer');
+    }
+  </script>
+</body>
+</html>
