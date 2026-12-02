@@ -568,13 +568,13 @@
     .ba-showcase-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 28px;
-      align-items: start;
+      gap: 24px;
+      align-items: stretch;
     }
 
     @media (min-width: 920px) {
       .ba-showcase-grid {
-        grid-template-columns: 1.05fr 0.95fr;
+        grid-template-columns: 1fr 1fr;
       }
     }
 
@@ -585,12 +585,17 @@
       border-radius: 24px;
       padding: 18px;
       box-shadow: 0 22px 46px rgba(15, 23, 42, 0.14);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
     }
 
     .ba-stage {
       position: relative;
       width: 100%;
-      height: 360px;
+      flex: 1;
+      min-height: 360px;
       border-radius: 18px;
       overflow: hidden;
       user-select: none;
@@ -601,7 +606,7 @@
 
     @media (min-width: 600px) {
       .ba-stage {
-        height: 410px;
+        min-height: 430px;
       }
     }
 
@@ -729,35 +734,31 @@
       font-weight: 600;
     }
 
-    .process-column {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
     .process-video-card {
       background: var(--bg-dark);
       color: var(--white);
       border: 1.5px solid rgba(217, 164, 65, 0.35);
-      border-radius: 22px;
-      padding: 16px;
-      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: 0 22px 46px rgba(15, 23, 42, 0.14);
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       align-items: center;
+      height: 100%;
     }
 
     .process-video-card video {
       width: 100%;
-      max-width: 300px;
+      max-width: 310px;
+      flex: 1;
       aspect-ratio: 9 / 16;
-      height: auto;
-      max-height: 460px;
+      max-height: 450px;
       object-fit: cover;
       border-radius: 16px;
       display: block;
       background: #05070A;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       border: 1px solid rgba(255, 255, 255, 0.12);
     }
 
@@ -765,21 +766,7 @@
       font-size: 13px;
       color: #CBD5E1;
       width: 100%;
-    }
-
-    .process-video-card video {
-      width: 100%;
-      max-height: 270px;
-      object-fit: cover;
-      border-radius: 14px;
-      display: block;
-      background: #05070A;
-      margin-bottom: 12px;
-    }
-
-    .process-video-caption {
-      font-size: 13px;
-      color: #CBD5E1;
+      padding: 4px 6px;
     }
 
     .process-video-caption strong {
@@ -789,12 +776,26 @@
       margin-bottom: 4px;
     }
 
+    .process-steps-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    @media (min-width: 860px) {
+      .process-steps-row {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
     .process-card {
       background: var(--white);
       border: 1.5px solid var(--border-light);
       border-radius: 20px;
       padding: 20px 22px;
       box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+      height: 100%;
     }
 
     .process-step {
@@ -819,6 +820,12 @@
     .process-card p {
       font-size: 13.8px;
       color: var(--ink-muted-light);
+    }
+
+    .process-cta-center {
+      display: flex;
+      justify-content: center;
+      margin-top: 26px;
     }
 
     /* Linha de Produtos (Loja em Casa) */
@@ -1309,47 +1316,51 @@
           </div>
         </div>
 
-        <!-- Vídeo Real do Processo + Etapas de Execução -->
-        <div class="process-column">
-          <div class="process-video-card">
-            <video controls playsinline preload="metadata" poster="./antes-banco.jpg">
-              <source src="./higienizacao-processo.mp4" type="video/mp4" />
-              Seu navegador não suporta reprodução de vídeo HTML5.
-            </video>
-            <div class="process-video-caption">
-              <strong>Bastidores reais do trabalho no banco (formato story)</strong>
-              Suba o vídeo como <code>higienizacao-processo.mp4</code> na mesma pasta do HTML para exibir o processo de higienização na página.
-            </div>
+        <!-- Bloco Simétrico do Vídeo Real do Processo -->
+        <div class="process-video-card">
+          <video controls playsinline preload="metadata" poster="./antes-banco.jpg">
+            <source src="./higienizacao-processo.mp4" type="video/mp4" />
+            Seu navegador não suporta reprodução de vídeo HTML5.
+          </video>
+          <div class="process-video-caption">
+            <strong>Bastidores reais do trabalho no banco (formato story)</strong>
+            Suba o vídeo como <code>higienizacao-processo.mp4</code> na mesma pasta do HTML para exibir o processo de higienização na página.
           </div>
-
-          <div class="process-card">
-            <span class="process-step">Etapa 01 • Ação Direta</span>
-            <h3>Aplicação controlada e extração profunda</h3>
-            <p>
-              Trabalhamos com espuma/solução adequada ao material e extração por sucção para soltar e remover sujeiras encravadas sem encharcar a espuma interna do banco.
-            </p>
-          </div>
-
-          <div class="process-card">
-            <span class="process-step">Etapa 02 • Sanidade &amp; Proteção</span>
-            <h3>Ozônio + hidratação do couro no mesmo protocolo</h3>
-            <p>
-              Combate odores e microrganismos na cabine e devolve maciez ao couro com acabamento limpo e natural — sem deixar toque pegajoso ou brilho artificial.
-            </p>
-          </div>
-
-          <div class="process-card">
-            <span class="process-step">Etapa 03 • Padrão de Entrega</span>
-            <h3>4h a 6h com hora marcada para você rodar tranquilo</h3>
-            <p>
-              Cada veículo tem seu horário reservado em <strong>Ananindeua — PA</strong> para execução criteriosa, conferência de detalhes e entrega com padrão de estética automotiva.
-            </p>
-          </div>
-
-          <button type="button" onclick="selecionarSolicitacao('Quero agendar a Higienização Interna Completa (R$ 600 • 4h a 6h)')" class="btn btn-zap">
-            Agendar Minha Vaga no WhatsApp ↗
-          </button>
         </div>
+      </div>
+
+      <!-- Passos 1, 2 e 3 lado a lado em 3 colunas -->
+      <div class="process-steps-row">
+        <div class="process-card">
+          <span class="process-step">Etapa 01 • Ação Direta</span>
+          <h3>Aplicação controlada e extração profunda</h3>
+          <p>
+            Trabalhamos com espuma/solução adequada ao material e extração por sucção para soltar e remover sujeiras encravadas sem encharcar a espuma interna do banco.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <span class="process-step">Etapa 02 • Sanidade &amp; Proteção</span>
+          <h3>Ozônio + hidratação do couro no mesmo protocolo</h3>
+          <p>
+            Combate odores e microrganismos na cabine e devolve maciez ao couro com acabamento limpo e natural — sem deixar toque pegajoso ou brilho artificial.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <span class="process-step">Etapa 03 • Padrão de Entrega</span>
+          <h3>4h a 6h com hora marcada para você rodar tranquilo</h3>
+          <p>
+            Cada veículo tem seu horário reservado em <strong>Ananindeua — PA</strong> para execução criteriosa, conferência de detalhes e entrega com padrão de estética automotiva.
+          </p>
+        </div>
+      </div>
+
+      <!-- Botão centralizado logo abaixo dos 3 passos -->
+      <div class="process-cta-center">
+        <button type="button" onclick="selecionarSolicitacao('Quero agendar a Higienização Interna Completa (R$ 600 • 4h a 6h)')" class="btn btn-zap">
+          Agendar Minha Vaga no WhatsApp ↗
+        </button>
       </div>
     </div>
   </section>
